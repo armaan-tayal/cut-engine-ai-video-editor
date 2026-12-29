@@ -1,4 +1,4 @@
-# Cut Engine: architecture
+# EditScribe: architecture
 
 One Node.js program serves the page, keeps the projects and runs the background work. There is no separate queue service, no cloud storage and no account system: everything lives in one folder (`MEDIA_DIR`).
 

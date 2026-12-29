@@ -1,4 +1,4 @@
-# Cut Engine editor 1.0: measurements
+# EditScribe 1.0: measurements
 
 Everything here was measured on 2026-12-29 on one machine, with the production build (`npm run build && npm start`). Nothing is estimated. Where a number was taken under load, or could not be taken again, it says so.
 

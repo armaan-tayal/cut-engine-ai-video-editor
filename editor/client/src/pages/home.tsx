@@ -70,7 +70,7 @@ export default function HomePage() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-4xl flex-col gap-8 px-5 py-10">
       <header className="space-y-2">
-        <h1 className="text-xl font-semibold">Cut Engine</h1>
+        <h1 className="text-xl font-semibold">EditScribe</h1>
         <p className="max-w-prose text-muted-foreground">
           Edit video by its timeline or by its words. Uploads continue where they stopped, every edit is saved as it is
           made, and the original file is never changed.

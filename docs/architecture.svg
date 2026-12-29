@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="Cut Engine architecture: browser, server, child processes, storage and the model service">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="EditScribe architecture: browser, server, child processes, storage and the model service">
 <rect width="1120" height="640" fill="#1c1a19"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8a09a"/></marker></defs>
 <rect x="24" y="24" width="220" height="592" rx="10" fill="none" stroke="#4a4542" stroke-dasharray="5 5"/>

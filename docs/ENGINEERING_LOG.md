@@ -1,6 +1,6 @@
-# Cut Engine: engineering log
+# EditScribe: engineering log
 
-Every problem met while building Cut Engine from 0.1 to 1.0.0, and what was done about it. One row per problem: what was seen, why it happened, the counter, and how the counter was checked.
+Every problem met while building EditScribe (called Cut Engine during the build) from 0.1 to 1.0.0, and what was done about it. One row per problem: what was seen, why it happened, the counter, and how the counter was checked.
 
 - Built on 2026-12-28 and 2026-12-29 in five stages. The stages, the design decisions and the dated run log are in [`ROADMAP.md`](../ROADMAP.md); this file collects the problems from it in one place.
 - "Checked" means measured or replayed: `ffprobe` on the export, a re-transcription of the export, a frame count, an automated test, or the flow replayed in a real browser. Nothing was judged by ear.

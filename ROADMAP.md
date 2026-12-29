@@ -1,5 +1,7 @@
 # Cut Engine roadmap
 
+The project was renamed EditScribe on 2026-12-29, after 1.0.0. This file is the record of the build and keeps the name used then.
+
 The single source of truth for what is built and what is next. Every build run reads this file first, works on the first stage that is not `done`, and updates the status and the log at the bottom before finishing.
 
 Target: the "AI-native video creation & editing platform" brief (resumable upload; transcript, scene and speaker indexing; editable multi-track timeline; AI edit planner that emits timeline operations; B-roll insertion; captions, audio cleanup and music; version history with undo for agent actions; async render and export).

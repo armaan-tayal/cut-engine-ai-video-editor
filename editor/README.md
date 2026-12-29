@@ -1,4 +1,4 @@
-# Cut Engine editor 1.0
+# EditScribe 1.0
 
 A video editor that runs in the browser and edits by operations, not by rewriting files. Upload a recording, and it is indexed in the background: audio levels, shot changes, a word-level transcript and who is speaking. Then cut it on the timeline, by deleting words from the transcript, or by telling the AI planner what you want ("remove the retakes and tighten the long pauses", "cut this to two minutes and keep the main points"). Add captions, clean the sound, put music under it, lay B-roll over it, and export an MP4.
 

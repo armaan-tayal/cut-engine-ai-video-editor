@@ -1,4 +1,4 @@
-# Cut Engine
+# EditScribe
 
 **An AI video editor that runs in the browser. Edit a recording by deleting words from its transcript, or describe the edit and review the plan before anything changes.**
 
@@ -66,8 +66,8 @@ More: [`docs/architecture.md`](docs/architecture.md).
 Needs Node.js 20 or newer and FFmpeg on the PATH.
 
 ```bash
-git clone https://github.com/armaan-tayal/cut-engine-ai-video-editor.git
-cd cut-engine-ai-video-editor/editor
+git clone https://github.com/armaan-tayal/editscribe.git
+cd editscribe/editor
 npm ci
 npm run build && npm start     # http://localhost:5000
 ```
@@ -147,7 +147,7 @@ The full list is in [`editor/README.md`](editor/README.md#limits).
 | [`editor/FLOWS.md`](editor/FLOWS.md) | The flows replayed in a browser before each release |
 | [`ROADMAP.md`](ROADMAP.md) | The five stages, the decisions made and the dated run log |
 | [`docs/stage-1-prompt.md`](docs/stage-1-prompt.md) | The prompt the first stage was built from |
-| [`cut-engine/`](cut-engine/) | The first command-line version (0.1), kept for reference |
+| [`cut-engine/`](cut-engine/) | The first command-line version (0.1), kept for reference. The project was called Cut Engine while it was built, and the roadmap and this folder keep that name. |
 
 ## Sample material, credits and licence
 
