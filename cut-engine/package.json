@@ -1,0 +1,13 @@
+{
+  "name": "cut-engine",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/test.js"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "20.x"
+  }
+}

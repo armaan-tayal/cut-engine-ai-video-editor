@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="Cut Engine architecture: browser, server, child processes, storage and the model service">
+<rect width="1120" height="640" fill="#1c1a19"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8a09a"/></marker></defs>
+<rect x="24" y="24" width="220" height="592" rx="10" fill="none" stroke="#4a4542" stroke-dasharray="5 5"/>
+<text x="38" y="48" fill="#a8a09a" font-size="13" font-weight="600" letter-spacing="0.6">BROWSER</text>
+<rect x="44" y="64" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="134.0" y="92.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Pages</text>
+<text x="134.0" y="111.0" fill="#a8a09a" font-size="12" text-anchor="middle">project list, editor</text>
+<rect x="44" y="152" width="180" height="64" rx="8" fill="#262321" stroke="#e0567f" stroke-width="1.5"/>
+<text x="134.0" y="180.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Timeline engine</text>
+<text x="134.0" y="199.0" fill="#a8a09a" font-size="12" text-anchor="middle">shared/timeline.ts</text>
+<rect x="44" y="240" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="134.0" y="268.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Player</text>
+<text x="134.0" y="287.0" fill="#a8a09a" font-size="12" text-anchor="middle">skips what was cut</text>
+<rect x="44" y="328" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="134.0" y="356.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Chunked upload</text>
+<text x="134.0" y="375.0" fill="#a8a09a" font-size="12" text-anchor="middle">8 MB pieces, resumes</text>
+<rect x="300" y="24" width="420" height="592" rx="10" fill="none" stroke="#4a4542" stroke-dasharray="5 5"/>
+<text x="314" y="48" fill="#a8a09a" font-size="13" font-weight="600" letter-spacing="0.6">NODE.JS SERVER (ONE PROCESS)</text>
+<rect x="320" y="64" width="380" height="52" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="510.0" y="86.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">HTTP API</text>
+<text x="510.0" y="105.0" fill="#a8a09a" font-size="12" text-anchor="middle">JSON, every body checked</text>
+<rect x="320" y="140" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="410.0" y="168.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Projects</text>
+<text x="410.0" y="187.0" fill="#a8a09a" font-size="12" text-anchor="middle">edit log, undo cursor</text>
+<rect x="520" y="140" width="180" height="64" rx="8" fill="#262321" stroke="#e0567f" stroke-width="1.5"/>
+<text x="610.0" y="168.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Timeline engine</text>
+<text x="610.0" y="187.0" fill="#a8a09a" font-size="12" text-anchor="middle">same code</text>
+<rect x="320" y="228" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="410.0" y="256.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Uploads</text>
+<text x="410.0" y="275.0" fill="#a8a09a" font-size="12" text-anchor="middle">resumable</text>
+<rect x="520" y="228" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="610.0" y="256.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Indexing</text>
+<text x="610.0" y="275.0" fill="#a8a09a" font-size="12" text-anchor="middle">two lanes, resumes</text>
+<rect x="320" y="316" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="410.0" y="344.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Captions</text>
+<text x="410.0" y="363.0" fill="#a8a09a" font-size="12" text-anchor="middle">from words and clips</text>
+<rect x="520" y="316" width="180" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="610.0" y="344.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Export queue</text>
+<text x="610.0" y="363.0" fill="#a8a09a" font-size="12" text-anchor="middle">jobs survive a restart</text>
+<rect x="320" y="404" width="380" height="64" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="510.0" y="432.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">AI edit planner</text>
+<text x="510.0" y="451.0" fill="#a8a09a" font-size="12" text-anchor="middle">numbered outline in, checked cuts out, applied as one edit</text>
+<rect x="776" y="24" width="320" height="280" rx="10" fill="none" stroke="#4a4542" stroke-dasharray="5 5"/>
+<text x="790" y="48" fill="#a8a09a" font-size="13" font-weight="600" letter-spacing="0.6">CHILD PROCESSES</text>
+<rect x="796" y="64" width="280" height="56" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="88.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">FFmpeg / ffprobe</text>
+<text x="936.0" y="107.0" fill="#a8a09a" font-size="12" text-anchor="middle">levels, poster, shot changes</text>
+<rect x="796" y="136" width="280" height="56" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="160.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Speech worker</text>
+<text x="936.0" y="179.0" fill="#a8a09a" font-size="12" text-anchor="middle">Whisper and voice model (ONNX)</text>
+<rect x="796" y="208" width="280" height="76" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="242.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">FFmpeg, one per clip</text>
+<text x="936.0" y="261.0" fill="#a8a09a" font-size="12" text-anchor="middle">then join, clean, level, mix</text>
+<rect x="776" y="328" width="320" height="176" rx="10" fill="none" stroke="#4a4542" stroke-dasharray="5 5"/>
+<text x="790" y="352" fill="#a8a09a" font-size="13" font-weight="600" letter-spacing="0.6">MEDIA_DIR ON DISK</text>
+<rect x="796" y="368" width="280" height="52" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="390.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">SQLite</text>
+<text x="936.0" y="409.0" fill="#a8a09a" font-size="12" text-anchor="middle">projects, steps, indexes, jobs</text>
+<rect x="796" y="432" width="280" height="52" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="454.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Files</text>
+<text x="936.0" y="473.0" fill="#a8a09a" font-size="12" text-anchor="middle">media, assets, renders, models</text>
+<rect x="796" y="540" width="280" height="60" rx="8" fill="#262321" stroke="#4a4542" stroke-width="1"/>
+<text x="936.0" y="566.0" fill="#ece8e4" font-size="15" font-weight="600" text-anchor="middle">Model service</text>
+<text x="936.0" y="585.0" fill="#a8a09a" font-size="12" text-anchor="middle">Anthropic or OpenAI</text>
+<path d="M224 92L318 88" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<text x="271" y="78" fill="#a8a09a" font-size="12" text-anchor="middle">status</text>
+<path d="M224 184L318 172" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="271" y="166" fill="#a8a09a" font-size="12" text-anchor="middle">edits</text>
+<path d="M224 360L318 264" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<text x="268" y="302" fill="#a8a09a" font-size="12" text-anchor="end">chunks</text>
+<path d="M500 172L518 172" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<path d="M500 260L518 260" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<path d="M700 246L794 98" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<path d="M700 262L794 166" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<path d="M700 340L794 252" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)"/>
+<path d="M720 416L774 416" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="747" y="406" fill="#a8a09a" font-size="12" text-anchor="middle">data</text>
+<path d="M700 444L794 566" stroke="#a8a09a" stroke-width="1.3" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="510" y="506" fill="#a8a09a" font-size="12" text-anchor="middle">The outlined engine is the same file on both sides: an edit shows at once</text>
+<text x="510" y="522" fill="#a8a09a" font-size="12" text-anchor="middle">in the browser and is checked and stored by the server.</text>
+<text x="510" y="562" fill="#a8a09a" font-size="12" text-anchor="middle">To the model: the words and pauses still on the timeline, numbered.</text>
+<text x="510" y="578" fill="#a8a09a" font-size="12" text-anchor="middle">Back: cuts as word numbers, never as times.</text>
+</svg>
