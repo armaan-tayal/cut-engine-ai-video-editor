@@ -7,7 +7,7 @@ A video editor that runs in the browser and edits by operations, not by rewritin
 - Uploads resume after a dropped connection. Indexing and exports go on after a restart of the server.
 - Speech recognition and speaker labels run on your machine. Only the AI planner talks to a model service, and only with the transcript.
 
-How it is built: [docs/architecture.md](../docs/architecture.md). What was measured: [docs/benchmarks.md](../docs/benchmarks.md). The stages and decisions: [ROADMAP.md](../ROADMAP.md).
+How it is built: [docs/architecture.md](../docs/architecture.md). What was measured: [docs/benchmarks.md](../docs/benchmarks.md). Every problem met while building it and how it was countered: [docs/ENGINEERING_LOG.md](../docs/ENGINEERING_LOG.md). The stages and decisions: [ROADMAP.md](../ROADMAP.md).
 
 ## Requirements
 
